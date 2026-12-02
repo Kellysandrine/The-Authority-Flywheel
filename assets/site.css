@@ -101,3 +101,41 @@ figcaption{margin-top:.7rem;text-align:center;font-size:.9rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .hero h1{max-width:18ch;font-size:clamp(2.7rem,5.4vw,5rem)}.sample{padding:1.3rem;background:var(--paper);color:var(--ink);border-radius:.8rem}.sample img{width:auto;height:clamp(190px,21vw,270px);max-width:100%;margin:0 auto 1rem;box-shadow:0 3px 15px #0002}.sample>a{display:block;text-align:center}.sample blockquote{margin:1rem 0 0;padding:1rem 0 0;border-top:1px solid var(--line);font-size:1.1rem}.sample footer{font-size:.84rem;margin-top:.45rem;color:var(--green)}.video-wrap{max-width:850px;margin-top:3rem}
+
+/* Offer-first sales page. The hero keeps one primary path and a quieter free option. */
+.hero{padding:clamp(2.15rem,4.3vw,4.25rem) 0 clamp(2.6rem,6vw,5.3rem);background:radial-gradient(ellipse 80% 52% at 50% 28%,#253e2d 0,transparent 82%),var(--dark)}
+.hero-intro{text-align:center;max-width:830px}
+.hero-intro .eyebrow{justify-content:center;margin-bottom:.7rem;font-size:.76rem;letter-spacing:.13em}
+.hero-intro h1{max-width:100%;font-size:clamp(2.4rem,6.45vw,5.6rem);line-height:1.02;letter-spacing:-.058em;text-wrap:balance}
+.hero-intro h1 em{display:inline}
+.hero-intro .hero-copy{margin:.8rem auto 0;max-width:52ch;color:#d7e1d6;font-size:clamp(1rem,1.7vw,1.25rem);text-wrap:pretty}
+.video-wrap{width:min(680px,calc(100% - 4rem));max-width:none;margin-top:clamp(1.25rem,2.4vw,2rem)}
+.video-wrap .media{width:100%;box-shadow:0 18px 58px #080f0a66;border-radius:.85rem}
+.hero-decision{margin:clamp(1.3rem,2.5vw,1.8rem) auto 0;text-align:center}
+.hero-decision>p:first-child{max-width:47ch;margin:0 auto .92rem;color:#d7e1d6;text-wrap:pretty}
+.hero-buy{min-height:3.2rem;padding-inline:1.4rem}
+.hero-decision .purchase-note{margin-top:.48rem}
+.hero-secondary{display:inline-block;margin-top:.85rem;padding:.25rem;color:#d7edce;font-size:.92rem}
+.reader-note{text-align:center;background:#19291f;border-top:1px solid #395343;padding:1.25rem 0}
+.reader-note blockquote{margin:0}
+.reader-note blockquote p{font-size:clamp(1rem,2vw,1.22rem);font-weight:670;text-wrap:balance}
+.reader-note footer{color:#c0cdc0;font-size:.84rem}
+.diagnostic-section h2{max-width:17ch}
+.diagnostic-result{padding-top:.82rem}
+.diagnostic-result ol{padding-left:1.25rem;margin:.5rem 0 .65rem}
+.diagnostic-result li+li{margin-top:.45rem}
+.diagnostic-result .result-detail{color:#34493b;font-size:.92rem}
+.diagnostic-result a{display:inline-block;margin-top:.4rem;font-weight:720;color:#31513b}
+.sample-links{display:flex;justify-content:center;flex-wrap:wrap;gap:.35rem 1.1rem}
+#system figure{max-width:100%;margin-inline:0}
+#inside details img+img{margin-top:.65rem}
+section[id],.media[id]{scroll-margin-top:1.25rem}
+@media(max-width:575px){
+ .video-wrap{width:calc(100% - 2rem)}
+ .hero-intro h1{font-size:clamp(2.45rem,10.1vw,3.8rem)}
+ .hero-intro .hero-copy{font-size:1rem}
+ .hero .media-meta{font-size:.78rem;padding:.55rem .7rem}
+ .hero-buy{max-width:100%;width:min(100%,20rem);gap:.32rem}
+ .hero-decision>p:first-child{font-size:.93rem}
+ .reader-note footer{margin-top:.25rem}
+}

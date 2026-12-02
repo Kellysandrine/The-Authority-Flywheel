@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Authority Flywheel Playbook | Kelly Sandrine</title>
-  <meta name="description" content="A practical client pipeline playbook for fitness coaches, content creators, and graphic designers. Build one repeatable path from first impression to repeat work.">
+  <meta name="description" content="A step-by-step playbook for independent service providers who want a repeatable way to attract clients, follow up, and turn good work into more inquiries.">
   <meta name="theme-color" content="#111714">
   <meta property="og:title" content="The Authority Flywheel Playbook">
   <meta property="og:description" content="Build a client pipeline you can repeat. A practical playbook for independent service providers by Kelly Sandrine.">
@@ -12,29 +12,24 @@
   <meta property="og:url" content="https://www.kellysandrine.com/">
   <meta property="og:image" content="https://www.kellysandrine.com/assets/flywheel-cover.png">
   <link rel="canonical" href="https://www.kellysandrine.com/">
-  <link rel="stylesheet" href="assets/site.css?v=3">
-  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=4">
+  <script src="assets/site.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="wrap bar">
       <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↻</span> Authority Flywheel</a>
-      <nav aria-label="Page sections"><a href="#system">The system</a><a href="#inside">What’s inside</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></nav>
+      <nav aria-label="Page sections"><a href="#diagnostic">Free starting plan</a><a href="#system">The four gears</a><a href="#inside">What’s inside</a></nav>
       <a class="button button-small" href="#buy">Get the playbook</a>
     </div>
   </header>
   <main id="main">
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <p class="eyebrow"><span></span> For independent service providers</p>
-          <h1>When one client project ends, <em>where does the next one come from?</em></h1>
-          <p class="hero-copy">Follow a personal trainer from one useful post to a paid coaching plan. Then use the emails, proposal, and weekly tracker to build that path for your own service.</p>
-          <div class="actions"><a class="button" href="https://www.kaazi.me/digital-product/eb53f2cd-5b98-49ef-a5fb-ecf37410815a?utm_source=kellysandrine.com&amp;utm_medium=referral&amp;utm_campaign=flywheel_preview">Get the playbook · RWF 15,000</a><a class="plain" href="#video">Watch Kelly’s story</a></div>
-          <p class="purchase-note">One-time purchase · Digital download</p>
-        </div>
-        <aside class="sample"><a href="assets/planner-preview.pdf"><img src="assets/planner-page.jpg" alt="A page from the playbook showing Nia’s weekly training planner"><strong>Preview the planner and follow-up emails ↗</strong></a><blockquote>“Within 6 weeks I had my first ever inbound lead.”<footer>Emelyne R. · Content Creator, Kigali · <a href="#reviews">Full review</a></footer></blockquote></aside>
+      <div class="wrap hero-intro">
+        <p class="eyebrow"><span></span> For coaches, creators &amp; designers</p>
+        <h1>Stop chasing your <em>next client.</em></h1>
+        <p class="hero-copy">Build a repeatable way to attract the right people, turn interest into paid work, and let your best work bring in the next inquiry.</p>
       </div>
       <div class="wrap video-wrap">
         <div class="media" id="video">
@@ -54,12 +49,37 @@
             <p>The playbook gives you a worked example, worksheets for your own audience and pricing, five follow-up emails, and a thirty-day plan. If you’re ready to build a client pipeline you can repeat, get the Authority Flywheel Playbook below.</p>
           </div></details></div>
         </div>
+        <div class="hero-decision">
+          <p>Use the playbook to build your first client path in 30 days, with examples, follow-up scripts, and a weekly tracker.</p>
+          <a class="button hero-buy" href="https://www.kaazi.me/digital-product/eb53f2cd-5b98-49ef-a5fb-ecf37410815a?utm_source=kellysandrine.com&amp;utm_medium=referral&amp;utm_campaign=flywheel_preview">Get the playbook <span aria-hidden="true">·</span> RWF 15,000</a>
+          <p class="purchase-note">One-time purchase · Digital download</p>
+          <a class="hero-secondary" href="#diagnostic">Find your first step for free <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    <div class="reader-note">
+      <div class="wrap">
+        <blockquote><p>“Within 6 weeks I had my first ever inbound lead.”</p><footer>Emelyne R. · Content Creator, Kigali · <a href="#reviews">Read her experience</a></footer></blockquote>
+      </div>
+    </div>
+    <section class="section diagnostic-section" id="diagnostic">
+      <div class="wrap system-grid">
+        <div><p class="eyebrow">Free personalised starting plan</p><h2>Find what’s getting in the way of your next client.</h2><p class="section-copy">Answer two questions. I’ll show you which part of the Flywheel to work on first, what to do this week, and what to track. No email required.</p></div>
+        <form class="diagnostic" id="flywheel-diagnostic">
+          <label for="role">What do you do?</label>
+          <select id="role" name="role" required><option value="">Choose your closest fit</option><option value="coach">Fitness coach</option><option value="creator">Content creator</option><option value="designer">Graphic designer</option></select>
+          <label for="stage">Where do things usually stall?</label>
+          <select id="stage" name="stage" required><option value="">Choose one recurring problem</option><option value="attract">Few relevant people find me</option><option value="engage">People show interest and then go quiet</option><option value="convert">Calls or quotes rarely turn into paid projects</option><option value="ascend">Projects end without repeat work or referrals</option></select>
+          <button class="button" type="submit">Show my starting plan</button>
+          <div class="diagnostic-result" id="diagnostic-result" role="status" aria-live="polite" hidden></div>
+          <noscript><p>Use the four gears above to match the stage where people usually stop.</p></noscript>
+        </form>
       </div>
     </section>
     <section class="section dark" id="problem">
       <div class="wrap">
         <p class="eyebrow">Start where clients get stuck</p>
-        <h2>Good work can still leave you chasing the next client.</h2>
+        <h2>Where are you losing your next client?</h2>
         <div class="avatars">
           <article><span class="avatar-index">01</span><h3>Fitness coach</h3><p>You post helpful tips, but the people in your DMs want a free routine. You need a way to see who’s ready for ongoing coaching.</p><p class="example">Start with a one-page weekly training planner.</p></article>
           <article><span class="avatar-index">02</span><h3>Content creator</h3><p>You get views and compliments, but the brands you want rarely send a useful brief. You need to make it clear what they can hire you for.</p><p class="example">Start with a short-form video brief.</p></article>
@@ -71,35 +91,21 @@
       <div class="wrap system-grid">
         <div>
           <p class="eyebrow">The four-gear system</p>
-          <h2>Give each step of the sale a job.</h2>
-          <p class="section-copy">The work that earns attention should lead to a useful conversation. The work you deliver should give you something you can use to earn the next one.</p><figure style="margin-top:1.5rem"><a href="assets/authority-gears.svg"><img src="assets/authority-gears.svg" alt="Four connected gears: Attract, Engage, Convert and Ascend. Client stories and referrals feed the next cycle." loading="lazy"></a></figure>
+          <h2>See how the four steps work together.</h2>
+          <p class="section-copy">Here’s how a personal trainer can go from one useful post to a paying client, then turn that client’s progress into a reason for someone else to reach out.</p><figure style="margin-top:1.5rem"><a href="assets/authority-gears.svg"><img src="assets/authority-gears.svg" alt="Four connected gears: Attract, Engage, Convert and Ascend. Client stories and referrals feed the next cycle." loading="lazy"></a></figure>
         </div>
         <ol class="gears">
-          <li><span>01</span><div><h3>Attract</h3><p>Speak to one buyer and give them a practical reason to take the next step.</p></div></li>
-          <li><span>02</span><div><h3>Engage</h3><p>Follow up with a useful resource, an example, and a clear invitation.</p></div></li>
-          <li><span>03</span><div><h3>Convert</h3><p>Ask what the buyer needs, agree on the scope, and make the next decision easy to understand.</p></div></li>
-          <li><span>04</span><div><h3>Ascend</h3><p>Review the work and take the next useful step: support, a referral, or approved proof.</p></div></li>
+          <li><span>01</span><div><h3>Attract</h3><p>Post one useful tip and offer a free first-week workout plan.</p></div></li>
+          <li><span>02</span><div><h3>Engage</h3><p>Send the plan by WhatsApp or email. Ask what normally gets in the way of training.</p></div></li>
+          <li><span>03</span><div><h3>Convert</h3><p>If they need ongoing help, explain what monthly one-on-one coaching includes, what it costs, and how to book.</p></div></li>
+          <li><span>04</span><div><h3>Ascend</h3><p>Review their progress and, with their permission, share what changed in your next post.</p></div></li>
         </ol>
-      </div>
-    </section>
-    <section class="section diagnostic-section" id="diagnostic">
-      <div class="wrap system-grid">
-        <div><p class="eyebrow">Free starting-point diagnostic</p><h2>Find the first thing to fix.</h2><p class="section-copy">Choose the role closest to yours and the problem you see most often. You’ll get one action you can take this week.</p></div>
-        <form class="diagnostic" id="flywheel-diagnostic">
-          <label for="role">What do you do?</label>
-          <select id="role" name="role" required><option value="">Choose your closest fit</option><option value="coach">Fitness coach</option><option value="creator">Content creator</option><option value="designer">Graphic designer</option></select>
-          <label for="stage">Where does it usually stall?</label>
-          <select id="stage" name="stage" required><option value="">Choose one recurring problem</option><option value="attract">Few relevant people find me</option><option value="engage">People show interest and then go quiet</option><option value="convert">Calls or quotes rarely turn into paid projects</option><option value="ascend">Projects end without repeat work or referrals</option></select>
-          <button class="button" type="submit">Show my first step</button>
-          <div class="diagnostic-result" id="diagnostic-result" role="status" aria-live="polite" hidden></div>
-          <noscript><p>Use the four gears above to match the stage where people usually stop.</p></noscript>
-        </form>
       </div>
     </section>
     <section class="section light" id="inside">
       <div class="wrap inside-grid">
-        <figure><img src="assets/flywheel-cover.png" width="612" height="792" loading="lazy" alt="The Authority Flywheel Playbook cover by Kelly Sandrine"><figcaption><a href="assets/nurture-example.pdf">Preview the gears, training emails, and pipeline chart</a></figcaption><details style="margin-top:1rem"><summary>See the email timeline and personal trainer pipeline chart</summary><img src="assets/nurture-timeline.svg" alt="Five nurture emails over eight days" loading="lazy"><img src="assets/fitness-pipeline-chart.svg" alt="Illustrative trainer pipeline from 120 visits to three starter packages sold" loading="lazy"></details></figure>
-        <div><p class="eyebrow">What you get</p><h2>Build it as you read.</h2><p class="section-copy">Work through one gear at a time, or use the 30-day plan to build and test your first complete client path.</p>
+        <figure><img src="assets/flywheel-cover.png" width="612" height="792" loading="lazy" alt="The Authority Flywheel Playbook cover by Kelly Sandrine"><figcaption class="sample-links"><a href="assets/planner-preview.pdf">Preview the planner ↗</a><a href="assets/nurture-example.pdf">Preview the follow-up emails ↗</a></figcaption><details style="margin-top:1rem"><summary>See the email timeline and personal trainer pipeline chart</summary><img src="assets/nurture-timeline.svg" alt="Five nurture emails over eight days" loading="lazy"><img src="assets/fitness-pipeline-chart.svg" alt="Illustrative trainer pipeline from 120 visits to three starter packages sold" loading="lazy"></details></figure>
+        <div><p class="eyebrow">What you get</p><h2>You’ll know what to post, say, and track.</h2><p class="section-copy">Start with the part you’re missing, or follow the full 30-day plan from first post to client follow-up.</p>
           <ul class="checklist">
             <li>A personal trainer case study and complete worked examples for a creator and a designer</li>
             <li>Five complete nurture emails you can adapt</li>
@@ -109,14 +115,6 @@
             <li>A 30-day plan with alternatives for readers starting from zero</li>
           </ul>
           <a class="button dark-button" href="#buy">Get the playbook</a>
-        </div>
-      </div>
-    </section>
-    <section class="section dark" id="author">
-      <div class="wrap author-grid">
-        <img src="ks.jpeg" alt="Kelly Sandrine" loading="lazy" width="320" height="320">
-        <div><p class="eyebrow">From Kelly Sandrine</p><h2>I built this in my own service business.</h2><p class="section-copy">I was working a nine-to-five, taking on freelance design and marketing gigs, and posting without a reliable way to find the next client. In Kigali, I built a system around how people found me, what I offered, and what happened after delivery.</p>
-          <p class="proof"><strong>3 inbound leads in month one</strong><span>My first retainer was RWF 180,000 per month. These are milestones from my business.</span></p>
         </div>
       </div>
     </section>
@@ -139,6 +137,14 @@
         </div>
       </div>
     </section>
+    <section class="section dark" id="author">
+      <div class="wrap author-grid">
+        <img src="ks.jpeg" alt="Kelly Sandrine" loading="lazy" width="320" height="320">
+        <div><p class="eyebrow">From Kelly Sandrine</p><h2>I built this in my own service business.</h2><p class="section-copy">I was working a nine-to-five, taking on freelance design and marketing gigs, and posting without a reliable way to find the next client. In Kigali, I built a system around how people found me, what I offered, and what happened after delivery.</p>
+          <p class="proof"><strong>3 inbound leads in month one</strong><span>My first retainer was RWF 180,000 per month. These are milestones from my business.</span></p>
+        </div>
+      </div>
+    </section>
     <section class="section light" id="faq">
       <div class="wrap system-grid">
         <div><p class="eyebrow">Before you buy</p><h2>Is it right for you?</h2></div>
@@ -152,7 +158,7 @@
     </section>
     <section class="buy-section" id="buy">
       <div class="wrap buy-box">
-        <div><p class="eyebrow">The Authority Flywheel Playbook</p><h2>Start building your client pipeline.</h2><p>Pick one service. Use the first worksheet to decide who it’s for and what those buyers should do next.</p></div>
+        <div><p class="eyebrow">The Authority Flywheel Playbook</p><h2>Build a client pipeline you can repeat.</h2><p>Pick one service. Use the first worksheet to decide who it’s for, why they’d reach out, and what you’ll say when they do.</p></div>
         <div class="buy-action"><strong>RWF 15,000</strong><a class="button" href="https://www.kaazi.me/digital-product/eb53f2cd-5b98-49ef-a5fb-ecf37410815a?utm_source=kellysandrine.com&amp;utm_medium=referral&amp;utm_campaign=flywheel_preview">Buy the playbook on Kaazi</a><span>One-time purchase · Digital download</span></div>
       </div>
     </section>

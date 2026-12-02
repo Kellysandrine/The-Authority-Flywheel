@@ -25,20 +25,46 @@ const recommendations = {
   },
 };
 
+const nextActions = {
+  attract: { prep: 'Choose one type of buyer and one problem they talk about already.', track: 'Count how many relevant people ask for the resource.' },
+  engage: { prep: 'Pick one useful resource to send, then write one question about what usually gets in the way.', track: 'Count how many people reply with a specific problem.' },
+  convert: { prep: 'Choose the service you can explain in one sentence and write down exactly what’s included.', track: 'Count how many prospects agree to a next step or book.' },
+  ascend: { prep: 'Choose one recent or current client and write down what changed during the work.', track: 'Count the follow-on conversations, introductions, or stories you have permission to share.' },
+};
+
 const diagnostic = document.querySelector('#flywheel-diagnostic');
 const result = document.querySelector('#diagnostic-result');
 
-diagnostic.addEventListener('submit', (event) => {
-  event.preventDefault();
-  const input = new FormData(diagnostic);
-  const recommendation = recommendations[input.get('stage')];
-  const nextStep = recommendation?.[input.get('role')];
-  if (!nextStep) return;
+if (diagnostic && result) {
+  diagnostic.addEventListener('change', () => { result.hidden = true; });
+  diagnostic.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const input = new FormData(diagnostic);
+    const stage = input.get('stage');
+    const role = input.get('role');
+    if (!Object.hasOwn(recommendations, stage)) return;
+    const recommendation = recommendations[stage];
+    if (!Object.hasOwn(recommendation, role) || role === 'name') return;
+    const next = nextActions[stage];
 
-  const heading = document.createElement('strong');
-  heading.textContent = `Start with ${recommendation.name}.`;
-  const action = document.createElement('p');
-  action.textContent = nextStep;
-  result.hidden = false;
-  result.replaceChildren(heading, action);
-});
+    const heading = document.createElement('strong');
+    heading.textContent = 'Start with ' + recommendation.name + '.';
+    const steps = document.createElement('ol');
+    for (const [label, copy] of [['Prepare:', next.prep], ['Do this week:', recommendation[role]], ['Track:', next.track]]) {
+      const step = document.createElement('li');
+      const bold = document.createElement('b');
+      bold.textContent = label + ' ';
+      step.append(bold, document.createTextNode(copy));
+      steps.append(step);
+    }
+
+    const note = document.createElement('p');
+    note.className = 'result-detail';
+    note.textContent = 'Work on this step first. You don’t need to fix the whole Flywheel at once.';
+    const more = document.createElement('a');
+    more.href = '#inside';
+    more.textContent = 'See what’s inside the playbook';
+    result.replaceChildren(heading, steps, note, more);
+    result.hidden = false;
+  });
+}
