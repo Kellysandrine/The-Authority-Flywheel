@@ -14,6 +14,8 @@
   <link rel="canonical" href="https://www.kellysandrine.com/">
   <link rel="stylesheet" href="assets/site.css?v=4">
   <script src="assets/site.js?v=2" defer></script>
+  <script src="assets/lead-capture.js" defer></script>
+  <link rel="stylesheet" href="assets/lead-capture.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -65,6 +67,7 @@
     <section class="section diagnostic-section" id="diagnostic">
       <div class="wrap system-grid">
         <div><p class="eyebrow">Free personalised starting plan</p><h2>Find what’s getting in the way of your next client.</h2><p class="section-copy">Answer two questions. I’ll show you which part of the Flywheel to work on first, what to do this week, and what to track. No email required.</p></div>
+        <div class="diagnostic-column">
         <form class="diagnostic" id="flywheel-diagnostic">
           <label for="role">What do you do?</label>
           <select id="role" name="role" required><option value="">Choose your closest fit</option><option value="coach">Fitness coach</option><option value="creator">Content creator</option><option value="designer">Graphic designer</option></select>
@@ -74,6 +77,21 @@
           <div class="diagnostic-result" id="diagnostic-result" role="status" aria-live="polite" hidden></div>
           <noscript><p>Use the four gears above to match the stage where people usually stop.</p></noscript>
         </form>
+        <section class="lead-panel" id="lead-panel" aria-labelledby="lead-title" data-endpoint="" data-privacy-url="" hidden>
+          <h3 id="lead-title">Want a tip for your next step?</h3>
+          <p id="lead-intro">Leave your email and I’ll follow up with a practical tip for the part of the Flywheel you’re working on.</p>
+          <p id="lead-demo" class="lead-demo" hidden>Preview only. Use trial@example.com. No email address is sent or stored.</p>
+          <form id="flywheel-lead-form" method="post" aria-describedby="lead-intro lead-notice">
+            <label for="lead-email">Email address</label>
+            <input id="lead-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+            <div class="lead-trap" aria-hidden="true"><label for="lead-website">Leave blank</label><input id="lead-website" name="website" tabindex="-1" autocomplete="off" maxlength="300"></div>
+            <label class="lead-consent" for="lead-consent"><input id="lead-consent" name="consent" type="checkbox" required> <span>Kelly may email me about my starting plan.</span></label>
+            <button class="button dark-button" type="submit">Request a follow-up tip</button>
+          </form>
+          <p id="lead-notice">Kelly uses your email and the two answers you chose to respond to this request. <a id="lead-privacy" hidden>Privacy and your choices</a></p>
+          <p id="lead-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        </section>
+        </div>
       </div>
     </section>
     <section class="section dark" id="problem">
