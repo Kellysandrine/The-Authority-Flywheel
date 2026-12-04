@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /*?lead_capture_demo=
+Sitemap: https://www.kellysandrine.com/sitemap.xml
