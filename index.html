@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Authority Flywheel: Get Clients Without Chasing | Kelly Sandrine</title>
   <meta name="description" content="A 30-day client acquisition playbook for freelancers, coaches and designers. Learn what to post, how to follow up, and how to turn inquiries into paid work.">
+  <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#111714">
   <meta property="og:title" content="Authority Flywheel: Get Clients Without Chasing">
   <meta property="og:description" content="A 30-day client acquisition playbook for freelancers, coaches and designers. Learn what to post, how to follow up, and how to turn inquiries into paid work.">
@@ -126,6 +127,25 @@
           <select id="stage" name="stage" required><option value="">Choose one recurring problem</option><option value="attract">Few relevant people find me</option><option value="engage">People show interest and then go quiet</option><option value="convert">Calls or quotes rarely turn into paid projects</option><option value="ascend">Projects end without repeat work or referrals</option></select>
           <button class="button" type="submit">Show my starting plan</button>
           <div class="diagnostic-result" id="diagnostic-result" role="status" aria-live="polite" hidden></div>
+          <div id="newsletter-demo" class="diagnostic-result" hidden aria-labelledby="newsletter-demo-title">
+            <p class="eyebrow" style="margin:0 0 .5rem">Newsletter preview</p>
+            <strong id="newsletter-demo-title">One move to win clients this week.</strong>
+            <p>Join Kelly’s free weekly email for practical ways to get found, follow up, and book better-fit work. Your first email includes a follow-up you can send today.</p>
+            <label for="newsletter-demo-address">Sample email address</label>
+            <input id="newsletter-demo-address" type="email" value="reader@example.com" disabled style="display:block; box-sizing:border-box; width:100%; padding:.65rem .8rem; border:1px solid #6d746b; border-radius:.6rem; background:#fff; color:#263229">
+            <p class="result-detail"><small>Demo only. The address is an example; no data is collected and no email is sent.</small></p>
+            <details id="newsletter-first-email">
+              <summary style="cursor:pointer; font-weight:700">Preview the first email</summary>
+              <div style="margin-top:.65rem">
+                <p><strong>Subject: A follow-up for the lead who went quiet</strong></p>
+                <p>Someone asked about your work and then disappeared? Don’t send “just checking in.” Give them a reason to reply.</p>
+                <blockquote style="margin:.75rem 0; padding-left:1rem; border-left:2px solid currentColor">Hey [name], you mentioned [goal]. One thing you can try this week: [specific, useful tip]. What’s harder right now: [obstacle A] or [obstacle B]?</blockquote>
+                <p>Pick one person who already asked about your service and send it today. Track whether they reply, not how many follow-ups you send.</p>
+                <p>Next week I’ll show you how to turn what they tell you into a clear offer.</p>
+                <p>Kelly</p>
+              </div>
+            </details>
+          </div>
           <noscript><p>Use the four gears above to match the stage where people usually stop.</p></noscript>
         </form>
       </div>
@@ -218,5 +238,17 @@
     </section>
   </main>
   <footer class="footer"><div class="wrap bar"><span>© Kelly Sandrine · Kigali, Rwanda</span><a href="#main">Back to top</a></div></footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const result = document.getElementById('diagnostic-result');
+      const mock = document.getElementById('newsletter-demo');
+      const sample = document.getElementById('newsletter-first-email');
+      if (!result || !mock || !sample) return;
+      new MutationObserver(() => {
+        mock.hidden = result.hidden;
+        if (result.hidden) sample.open = false;
+      }).observe(result, { attributes: true, attributeFilter: ['hidden'] });
+    });
+  </script>
 </body>
 </html>
